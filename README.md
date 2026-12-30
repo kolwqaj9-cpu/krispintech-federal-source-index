@@ -1,3 +1,7 @@
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/kolwqaj9-cpu/krispintech-federal-source-index/blob/main/colab.ipynb)
+[![Dataset Page](https://img.shields.io/badge/dataset-page-1f4e79)](https://kolwqaj9-cpu.github.io/krispintech-federal-source-index/)
+[![Schema.org Dataset](https://img.shields.io/badge/schema.org-Dataset-0f7a3d)](https://raw.githubusercontent.com/kolwqaj9-cpu/krispintech-federal-source-index/main/dataset.jsonld)
+
 ---
 license: other
 license_name: public-domain-us-gov
